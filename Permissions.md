@@ -1,4 +1,4 @@
-ommands:
+Commands:
 Head Command
 
 /mh head give [<toPlayer>] [<mobname|playername>] [<Displayname>] [<Amount>]
