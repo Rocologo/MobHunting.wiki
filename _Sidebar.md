@@ -1,7 +1,7 @@
 # [Home](https://github.com/Rocologo/MobHunting/wiki/)
 
-## [Commands]
+## Commands
 * [/mobhunt head]
 * [/mobhunt leaderboard]
 
-## [Permissions]
+## Permissions
