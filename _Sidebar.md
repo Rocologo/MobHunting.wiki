@@ -3,4 +3,5 @@
 ## [Commands]
 * [/mobhunt head]
 * [/mobhunt leaderboard]
+
 ## [Permissions]
