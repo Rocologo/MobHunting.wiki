@@ -2,22 +2,22 @@ MobHunting adds a new level of fun to hunting monsters, animals or opponents. No
 
 ##Features
 
-    Reward Money from killing monsters. (Vault and Gringotts supported).
-    Reward / Punish Money from killing mobs/animals.
-    Give players a Mobhead / Playerhead as a reward.
-    Steal money from other players pockets
-    Put a bounty on your enemies and get them killed.
-    Run a console command as a reward | punishment | to start a Skull Collection | Give permission to something.
-    Modifiers to increase your income for creative kills
-    Many Achievements to collect
-    MasterMobHunters (Citizens2) and Signs
-    Leaderboards
-    Mob grinder detection
-    Heavily customizable
-    Language support.
-    MySQL support is optional
-    Support for Minecraft 1.7.9 - 1.11
-    Tested on SpigotMC, CraftBukkit, PaperSpigot/PaperClip, Glowstone & Cauldron
+    * Reward Money from killing monsters. (Vault and Gringotts supported).
+*     Reward / Punish Money from killing mobs/animals.
+*     Give players a Mobhead / Playerhead as a reward.
+*     Steal money from other players pockets
+*     Put a bounty on your enemies and get them killed.
+*     Run a console command as a reward | punishment | to start a Skull Collection | Give permission to something.
+*     Modifiers to increase your income for creative kills
+*     Many Achievements to collect
+*     MasterMobHunters (Citizens2) and Signs
+*     Leaderboards
+*     Mob grinder detection
+*     Heavily customizable
+*     Language support.
+*     MySQL support is optional
+*     Support for Minecraft 1.7.9 - 1.11
+*     Tested on SpigotMC, CraftBukkit, PaperSpigot/PaperClip, Glowstone & Cauldron
 
 ##Requirements
 To use MobHunting, all you need is Vault and a Vault compatible economy plugin
