@@ -1,7 +1,6 @@
 MobHunting adds a new level of fun to hunting monsters, animals or opponents. Now you can get money or even dead players skull from kills, get bonuses for skilled and creative kills, and get special achievements!
 
 ##Features
-
     * Reward Money from killing monsters. (Vault and Gringotts supported).
     * Reward / Punish Money from killing mobs/animals.
     * Give players a Mobhead / Playerhead as a reward.
