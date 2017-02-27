@@ -7,6 +7,7 @@
 * [/mobhunt learn]
 * [/mobhunt bounty]
 * [/mobhunt mute]
+* [/mobhunt money]
 * [/mobhunt achievements]
 * [/mobhunt npc]
 * [/mobhunt top]
